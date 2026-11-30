@@ -1,0 +1,13 @@
+Experiment,Model,CV R² (mean),CV R² (std),R2,MAE,RMSE,MAPE
+Without broker_quote (primary),Linear Regression,0.4587,0.0215,0.5133,123065.44,190290.41,31.82
+Without broker_quote (primary),Ridge Regression,0.4588,0.0215,0.5134,123037.95,190283.63,31.81
+Without broker_quote (primary),Random Forest,0.859,0.0257,0.9082,49795.62,82665.17,12.08
+Without broker_quote (primary),HistGradientBoosting,0.8779,0.0163,0.9171,46388.73,78558.64,11.04
+With broker_quote,Linear Regression,0.9397,0.0523,0.9623,26062.5,52930.2,8.24
+With broker_quote,Ridge Regression,0.9397,0.0523,0.9624,26060.72,52911.87,8.25
+With broker_quote,Random Forest,0.9292,0.0488,0.9727,19786.15,45110.59,5.0
+With broker_quote,HistGradientBoosting,0.9452,0.0388,0.9769,19994.14,41428.99,5.46
+With original_price (no broker_quote),Linear Regression,0.6883,0.0477,0.7697,86098.12,130897.33,24.23
+With original_price (no broker_quote),Ridge Regression,0.6884,0.0477,0.7698,86088.16,130887.28,24.23
+With original_price (no broker_quote),Random Forest,0.8861,0.0253,0.9335,40942.4,70340.13,10.42
+With original_price (no broker_quote),HistGradientBoosting,0.8848,0.0294,0.9428,38972.75,65227.59,10.13
